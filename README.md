@@ -18,9 +18,6 @@
     <a href="https://discord.com">
       <img src="https://img.shields.io/badge/Discord-AwayFromKane-2b2d31?style=for-the-badge&logo=discord&logoColor=5865f2" alt="Discord" />
     </a>
-    <a href="https://github.com/AwayFromKane">
-      <img src="https://img.shields.io/github/followers/awayfromkane?style=for-the-badge&logo=github&logoColor=c9d1d9&color=1f242c" alt="GitHub Followers" />
-    </a>
     <img src="https://api.visitorbadge.io/api/visitors?path=AwayFromKane&label=VIEWS&labelColor=161b22&countColor=21262d&style=for-the-badge" alt="Profile Views" />
   </p>
 
