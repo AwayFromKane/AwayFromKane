@@ -1,4 +1,5 @@
 <div align="center">
+  <img width="1584" height="396" alt="Profile Banner KC" src="https://github.com/user-attachments/assets/6005c300-3671-4c81-bb3c-7899b7837d44" />
 
   <!-- Dynamic Typing SVG Banner -->
   <a href="https://git.io/typing-svg">
